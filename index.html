@@ -5,92 +5,272 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>REVENGE STUDIOS</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{background:#080808;color:#fff;font-family:Arial,sans-serif}
-header{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#101010;border-bottom:1px solid #32121b;position:sticky;top:0;z-index:10}
-.logo{font-size:21px;font-weight:900;letter-spacing:2px}
-.logo span,.red{color:#ed2548}
-nav{display:flex;gap:25px}
-nav a{color:#ccc;text-decoration:none;font-size:12px;letter-spacing:1px;transition:.3s}
-nav a:hover{color:#ed2548}
-.hero{min-height:570px;padding:100px 9%;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 45%,#48101f 0%,transparent 42%),linear-gradient(120deg,#080808,#150b0e)}
-.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #782039;border-radius:50%;right:8%;top:20%;box-shadow:0 0 0 35px #ed254810,0 0 0 70px #ed254808}
-.eyebrow{color:#ed2548;letter-spacing:4px;font-size:12px;font-weight:bold;margin-bottom:25px}
-h1{font-size:clamp(48px,9vw,92px);line-height:.98;font-weight:900;letter-spacing:-3px;position:relative;z-index:1}
-.hero p{color:#aaa;max-width:460px;line-height:1.8;margin:25px 0 30px;position:relative;z-index:1}
-.btn{display:inline-block;background:#ed2548;color:white;text-decoration:none;padding:16px 25px;font-size:12px;font-weight:bold;letter-spacing:1px;width:fit-content;transition:.3s;position:relative;z-index:1}
-.btn:hover{background:white;color:#111;transform:translateY(-3px)}
-section{padding:85px 9%}
-.kicker{font-size:11px;letter-spacing:4px;color:#ed2548;margin-bottom:14px;font-weight:bold}
-h2{font-size:36px;margin-bottom:35px}
-.project{max-width:700px;background:#111;border:1px solid #292929;transition:.3s}
-.project:hover{border-color:#ed2548;transform:translateY(-5px)}
-.art{height:260px;background:radial-gradient(ellipse at center,#68172b,#190a10 55%,#0b0b0b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.art:before,.art:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ed254855;border-radius:50%;box-shadow:0 0 30px #ed254822}
-.art:after{width:270px;height:270px}
-.art strong{font-size:clamp(40px,8vw,65px);letter-spacing:9px;color:white;z-index:1;text-shadow:0 0 25px #ed2548}
-.info{padding:28px}
-.info small{color:#ed2548;letter-spacing:2px;font-weight:bold}
-.info h3{font-size:27px;margin:14px 0}
-.info p,.about p{color:#aaa;line-height:1.8}
-.about{background:#111;border-top:1px solid #252525}
-.about p{max-width:650px}
-footer{text-align:center;padding:35px 15px;color:#777;font-size:12px;border-top:1px solid #252525}
-footer span{color:#ed2548}
-@media(max-width:600px){
-header{padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap;gap:12px;padding-top:15px;padding-bottom:15px}
-.logo{font-size:18px}
-nav{gap:15px}
-nav a{font-size:10px}
-.hero{min-height:510px;padding:80px 7%}
-.hero:after{right:-130px;top:25%}
-section{padding:65px 7%}
-h2{font-size:30px}
-.art{height:220px}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  border-bottom: 1px solid #222;
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.hero {
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 10%;
+  background:
+    radial-gradient(ellipse at 75% 50%, #251010 0%, transparent 55%),
+    #080808;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 9vw, 85px);
+  letter-spacing: 3px;
+  line-height: 1.1;
+}
+
+.hero h1 span {
+  color: #d52c35;
+}
+
+.hero p {
+  color: #aaa;
+  margin-top: 22px;
+  line-height: 1.8;
+  max-width: 470px;
+}
+
+.section {
+  padding: 75px 10%;
+}
+
+.section-label {
+  color: #d52c35;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.section h2 {
+  font-size: 34px;
+  margin-bottom: 35px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #111;
+  border: 1px solid #292929;
+  min-height: 290px;
+  overflow: hidden;
+}
+
+.project-art {
+  background:
+    radial-gradient(ellipse at center, #103b58 0%, #07121d 45%, #050505 80%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-art::before,
+.project-art::after {
+  content: "";
+  position: absolute;
+  width: 130%;
+  height: 2px;
+  background: #35baff;
+  box-shadow: 0 0 12px #168bff;
+  transform: rotate(-12deg);
+}
+
+.project-art::after {
+  transform: rotate(12deg);
+  opacity: .35;
+}
+
+.project-art span {
+  font-size: clamp(35px, 6vw, 65px);
+  font-weight: 900;
+  letter-spacing: 5px;
+  z-index: 1;
+  text-shadow: 0 0 20px #168bff;
+}
+
+.project-info {
+  padding: 45px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-info small {
+  color: #42baff;
+  letter-spacing: 3px;
+  font-size: 10px;
+  margin-bottom: 17px;
+}
+
+.project-info h3 {
+  font-size: 36px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.project-info p {
+  color: #aaa;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.project-status {
+  color: #42baff;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+
+.about {
+  background: #101010;
+  text-align: center;
+}
+
+.about p {
+  color: #aaa;
+  line-height: 1.9;
+  max-width: 600px;
+  margin: auto;
+}
+
+footer {
+  padding: 30px 10%;
+  text-align: center;
+  color: #666;
+  font-size: 11px;
+  letter-spacing: 2px;
+  border-top: 1px solid #222;
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav a {
+    margin: 0 9px;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .project-info {
+    padding: 30px 25px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">REVENGE <span>STUDIOS</span></div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#projects">PROJECTS</a>
-<a href="#about">ABOUT</a>
-</nav>
+  <div class="brand">REVENGE STUDIOS</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#about">ABOUT</a>
+  </nav>
 </header>
 
-<main>
 <section class="hero" id="home">
-<div class="eyebrow">WELCOME TO OUR UNIVERSE</div>
-<h1>WE CREATE<br><span class="red">LEGENDS.</span></h1>
-<p>Original stories. Unique heroes. Unlimited imagination. Welcome to the universe of REVENGE STUDIOS.</p>
-<a class="btn" href="#projects">DISCOVER OUR WORLD →</a>
+  <h1>WE CREATE<br><span>LEGENDS.</span></h1>
+  <p>
+    Original stories. Unique heroes.
+    Unlimited imagination.
+    Welcome to the universe of REVENGE STUDIOS.
+  </p>
 </section>
 
-<section id="projects">
-<div class="kicker">OUR CREATIVE WORLD</div>
-<h2>FEATURED PROJECT</h2>
-<div class="project">
-<div class="art"><strong>REVERB</strong></div>
-<div class="info">
-<small>ORIGINAL COMIC SERIES</small>
-<h3>REVERB</h3>
-<p>A new hero. A new story. An entirely new beginning.</p>
-</div>
-</div>
+<section class="section" id="projects">
+  <div class="section-label">OUR UNIVERSE</div>
+  <h2>FEATURED PROJECT</h2>
+
+  <div class="project-card">
+    <div class="project-art">
+      <span>REVERB</span>
+    </div>
+
+    <div class="project-info">
+      <small>FIRST EDITION</small>
+      <h3>REVERB</h3>
+      <p>
+        A new hero. A new story.
+        An entirely new beginning.
+        Discover the first original project
+        from REVENGE STUDIOS.
+      </p>
+      <div class="project-status">COMING SOON</div>
+    </div>
+  </div>
 </section>
 
-<section class="about" id="about">
-<div class="kicker">BEHIND THE UNIVERSE</div>
-<h2>ABOUT US</h2>
-<p>REVENGE STUDIOS is an independent creative studio building original characters, worlds and stories. Our journey starts here.</p>
+<section class="section about" id="about">
+  <div class="section-label">WHO WE ARE</div>
+  <h2>ABOUT US</h2>
+  <p>
+    REVENGE STUDIOS is an independent creative studio
+    building original worlds, unforgettable characters,
+    and stories worth telling.
+  </p>
 </section>
-</main>
 
-<footer>© 2026 <span>REVENGE STUDIOS</span>. ALL RIGHTS RESERVED.</footer>
+<footer>
+  © 2026 REVENGE STUDIOS. ALL RIGHTS RESERVED.
+</footer>
+
 </body>
 </html>
+
 
         
