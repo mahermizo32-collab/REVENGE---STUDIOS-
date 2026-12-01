@@ -74,5 +74,117 @@ nav a{margin:0 9px}
 </section>
 <footer>© 2026 REVENGE STUDIOS. ALL RIGHTS RESERVED.</footer>
 </body>
-</html>
+ <section class="upcoming">
+  <div class="section-heading">
+    <span>THE FUTURE OF REVENGE STUDIOS</span>
+    <h2>UPCOMING <b>PROJECTS</b></h2>
+    <p>NEW WORLDS. NEW STORIES. NEW LEGENDS.</p>
+  </div>
 
+  <div class="projects-grid">
+
+    <div class="project-card reverb">
+      <div class="project-content">
+        <span class="project-number">PROJECT 01</span>
+        <h3>REVERB</h3>
+        <p>FIRST EDITION</p>
+        <span class="status">COMING SOON</span>
+      </div>
+    </div>
+
+    <div class="project-card mystery">
+      <div class="project-content">
+        <span class="project-number">PROJECT 02</span>
+        <h3>THE NEXT LEGEND</h3>
+        <p>ANOTHER STORY IS COMING</p>
+        <span class="status">IN DEVELOPMENT</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.upcoming {
+  padding: 85px 20px;
+  background: linear-gradient(180deg,#080808,#171010,#080808);
+  color: white;
+  text-align: center;
+}
+.section-heading span {
+  color: #e50914;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+.section-heading h2 {
+  font-size: 36px;
+  letter-spacing: 3px;
+  margin: 15px 0;
+}
+.section-heading h2 b {
+  color: #e50914;
+}
+.section-heading p {
+  color: #999;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 25px;
+  max-width: 950px;
+  margin: 50px auto 0;
+}
+.project-card {
+  min-height: 300px;
+  display: flex;
+  align-items: end;
+  text-align: left;
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid #383030;
+  position: relative;
+  overflow: hidden;
+  transition: .3s;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #e50914;
+  box-shadow: 0 10px 35px #e5091433;
+}
+.reverb {
+  background: radial-gradient(ellipse at 50% 30%,#38151b,#12090c 65%,#050505);
+}
+.mystery {
+  background: radial-gradient(ellipse at 50% 30%,#292929,#101010 65%,#050505);
+}
+.project-content {
+  position: relative;
+}
+.project-number {
+  color: #e50914;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+.project-content h3 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  margin: 12px 0 5px;
+}
+.project-content p {
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+.status {
+  display: inline-block;
+  margin-top: 18px;
+  border: 1px solid #e50914;
+  color: #ff3943;
+  padding: 8px 13px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+</style>
+ <html/>
