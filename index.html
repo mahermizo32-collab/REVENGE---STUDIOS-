@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e50914">
+   <head>
    <meta name="google-site-verification" content="svfYalvUebhCWEYnziQDZzeVu4jJ768ty4MthWiavVU" /><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>REVENGE STUDIOS</title>
@@ -73,6 +75,13 @@ nav a{margin:0 9px}
 <p>REVENGE STUDIOS is an independent creative studio building original worlds, unforgettable characters, and stories worth telling.</p>
 </section>
 <footer>© 2026 REVENGE STUDIOS. ALL RIGHTS RESERVED.</footer>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./service-worker.js");
+    });
+  }
+</script>
 </body>
  <section class="upcoming">
   <div class="section-heading">
