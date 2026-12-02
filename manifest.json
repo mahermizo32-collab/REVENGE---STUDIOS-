@@ -1,0 +1,10 @@
+{
+  "name": "REVENGE STUDIOS",
+  "short_name": "REVENGE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#e50914",
+  "description": "REVENGE STUDIOS — We Create Legends.",
+  "icons": []
+}
