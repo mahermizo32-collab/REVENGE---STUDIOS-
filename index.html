@@ -1,215 +1,108 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#e50914">
-   <head>
-   <meta name="google-site-verification" content="svfYalvUebhCWEYnziQDZzeVu4jJ768ty4MthWiavVU" /><meta charset="UTF-8">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="svfYalvUebhCWEYnziQDZzeVu4jJ768ty4MthWiavVU">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>REVENGE STUDIOS</title>
+<meta name="theme-color" content="#10101a">
+<link rel="manifest" href="manifest.json">
+<title>REVENGE COMICS</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#080808;color:white;font-family:Arial,sans-serif}
-header{display:flex;justify-content:space-between;align-items:center;padding:24px 8%;border-bottom:1px solid #222}
-.brand{font-size:19px;font-weight:bold;letter-spacing:3px}
-nav a{color:#aaa;text-decoration:none;margin-left:22px;font-size:12px;letter-spacing:1px}
-nav a:hover{color:white}
-.hero{min-height:430px;display:flex;flex-direction:column;justify-content:center;padding:80px 10%;background:radial-gradient(ellipse at 75% 50%,#251010 0%,transparent 55%),#080808}
-.hero h1{font-size:clamp(42px,9vw,85px);letter-spacing:3px;line-height:1.1}
-.hero h1 span{color:#d52c35}
-.hero p{color:#aaa;margin-top:22px;line-height:1.8;max-width:470px}
-.section{padding:75px 10%}
-.section-label{color:#d52c35;font-size:12px;letter-spacing:4px;margin-bottom:15px}
-.section h2{font-size:34px;margin-bottom:35px}
-.project-card{display:grid;grid-template-columns:1fr 1fr;background:#111;border:1px solid #292929;min-height:290px;overflow:hidden}
-.project-art{background:radial-gradient(ellipse at center,#103b58 0%,#07121d 45%,#050505 80%);display:flex;align-items:center;justify-content:center;min-height:260px;position:relative;overflow:hidden}
-.project-art::before,.project-art::after{content:"";position:absolute;width:130%;height:2px;background:#35baff;box-shadow:0 0 12px #168bff;transform:rotate(-12deg)}
-.project-art::after{transform:rotate(12deg);opacity:.35}
-.project-art span{font-size:clamp(35px,6vw,65px);font-weight:900;letter-spacing:5px;z-index:1;text-shadow:0 0 20px #168bff}
-.project-info{padding:45px 35px;display:flex;flex-direction:column;justify-content:center}
-.project-info small{color:#42baff;letter-spacing:3px;font-size:10px;margin-bottom:17px}
-.project-info h3{font-size:36px;letter-spacing:3px;margin-bottom:15px}
-.project-info p{color:#aaa;line-height:1.8;font-size:14px}
-.project-status{color:#42baff;font-size:11px;letter-spacing:2px;margin-top:25px}
-.about{background:#101010;text-align:center}
-.about p{color:#aaa;line-height:1.9;max-width:600px;margin:auto}
-footer{padding:30px 10%;text-align:center;color:#666;font-size:11px;letter-spacing:2px;border-top:1px solid #222}
-@media(max-width:650px){
-header{flex-direction:column;gap:20px}
-nav a{margin:0 9px}
-.project-card{grid-template-columns:1fr}
-.project-info{padding:30px 25px}
+body{background:#10101a;color:#fff;font-family:Arial,sans-serif;overflow-x:hidden}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#11111b;border-bottom:1px solid #34304b}
+.brand{font-size:21px;font-weight:900;letter-spacing:4px}
+.brand span{display:block;font-size:10px;letter-spacing:7px;background:linear-gradient(90deg,#ff304b,#438cff);-webkit-background-clip:text;color:transparent;margin-top:5px}
+nav{display:flex;gap:30px}
+nav a{color:#c5c2ce;text-decoration:none;font-size:11px;letter-spacing:2px;transition:.3s}
+nav a:hover{color:#ff536b}
+.hero{min-height:560px;padding:90px 5%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;background:radial-gradient(ellipse at 10% 50%,#75182d77,transparent 48%),radial-gradient(ellipse at 90% 50%,#174b9577,transparent 48%),#11111b}
+.hero::before{content:"";position:absolute;top:18%;width:75%;height:2px;background:linear-gradient(90deg,transparent,#ff304b,#438cff,transparent);box-shadow:0 0 18px #478cff}
+.hero h1{font-size:clamp(55px,12vw,145px);font-weight:1000;letter-spacing:clamp(2px,1vw,12px);line-height:1;background:linear-gradient(100deg,#ff4058 5%,#f1eaf0 45%,#398bff 90%);-webkit-background-clip:text;color:transparent;text-shadow:0 0 35px #3d6eff33}
+.hero .subtitle{margin-top:24px;font-size:15px;letter-spacing:12px;color:#e2dce9}
+.hero p{margin-top:30px;color:#c4bfd0;font-size:11px;letter-spacing:5px}
+.section{padding:90px 8%}
+.label{font-size:11px;letter-spacing:5px;background:linear-gradient(90deg,#ff4059,#4b91ff);-webkit-background-clip:text;color:transparent;margin-bottom:18px}
+.reverb{background:radial-gradient(ellipse at 10% 50%,#72182b55,transparent 50%),radial-gradient(ellipse at 90% 50%,#174a8b55,transparent 50%),#14141f;border-top:1px solid #503044;border-bottom:1px solid #293e62}
+.reverb-content{max-width:1150px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px}
+.cover-frame{border-radius:24px;overflow:hidden;border:1px solid #65445d;box-shadow:0 15px 45px #08081088}
+.cover-frame img{width:100%;display:block}
+.reverb-info h2{font-size:clamp(42px,6vw,65px);letter-spacing:5px;margin:15px 0}
+.reverb-info p{color:#c0bdca;font-size:14px;line-height:2;max-width:440px}
+.reverb-status{display:inline-block;margin-top:28px;padding:13px 24px;border:1px solid #e34260;border-radius:30px;color:#fff;font-size:10px;letter-spacing:3px;box-shadow:0 0 15px #6c376633}
+.characters{text-align:center;background:radial-gradient(ellipse at 15% 50%,#68182b44,transparent 55%),radial-gradient(ellipse at 85% 50%,#17417b44,transparent 55%),#11111b}
+.section-title{font-size:clamp(30px,5vw,48px);letter-spacing:3px}
+.characters-card{max-width:1050px;min-height:290px;margin:45px auto 0;display:flex;justify-content:center;align-items:center;text-decoration:none;border:1px solid #59405e;border-radius:28px;overflow:hidden;background:linear-gradient(110deg,#361725,#172747);transition:.4s}
+.characters-card:hover{border-color:#548dff;box-shadow:0 0 30px #d42d5055,0 0 35px #287bff55;transform:translateY(-4px)}
+.characters-card h2{font-size:clamp(30px,6vw,55px);letter-spacing:8px;color:#fff}
+footer{background:#0c0c14;border-top:1px solid #393047;border-radius:25px 25px 0 0;padding:40px 8%;text-align:center;color:#aaa6b8;font-size:10px;letter-spacing:3px;line-height:2.5}
+@media(max-width:700px){
+header{padding:25px 5%;flex-direction:column;gap:25px}
+nav{gap:15px}
+nav a{font-size:9px}
+.hero{min-height:420px}
+.hero .subtitle{letter-spacing:8px}
+.section{padding:70px 6%}
+.reverb-content{grid-template-columns:1fr;gap:35px}
+.reverb-info{text-align:center}
+.reverb-info p{margin:auto}
+.characters-card{min-height:230px;border-radius:22px}
 }
 </style>
 </head>
 <body>
 <header>
-<div class="brand">REVENGE STUDIOS</div>
+<div class="brand">REVENGE<span>COMICS</span></div>
 <nav>
-<a href="#home">HOME</a>
-<a href="#projects">PROJECTS</a>
+<a href="index.html">HOME</a>
+<a href="comics.html">COMICS</a>
 <a href="about.html">ABOUT</a>
+<a href="contact.html">CONTACT</a>
 </nav>
 </header>
-<section class="hero" id="home">
-<h1>WE CREATE<br><span>LEGENDS.</span></h1>
-<p>Original stories. Unique heroes. Unlimited imagination. Welcome to the universe of REVENGE STUDIOS.</p>
+
+<section class="hero">
+<h1>REVENGE</h1>
+<div class="subtitle">COMICS</div>
+<p>WE CREATE LEGENDS.</p>
 </section>
-<section class="section" id="projects">
-<div class="section-label">OUR UNIVERSE</div>
-<h2>FEATURED PROJECT</h2>
-<div class="project-card">
-<div class="project-art"><span>REVERB</span></div>
-<div class="project-info">
-<small>FIRST EDITION</small>
-<h3>REVERB</h3>
-<p>A new hero. A new story. An entirely new beginning. Discover the first original project from REVENGE STUDIOS.</p>
-<div class="project-status">COMING SOON</div>
+
+<section class="section reverb">
+<div class="reverb-content">
+<div class="cover-frame">
+<img src="reverb-cover.webp" alt="REVERB First Edition comic cover">
+</div>
+<div class="reverb-info">
+<div class="label">PROJECT 01 / FIRST EDITION</div>
+<h2>REVERB</h2>
+<p>A new hero. A new story. An entirely new beginning. Discover the first original comic from REVENGE COMICS.</p>
+<div class="reverb-status">COMING SOON</div>
 </div>
 </div>
 </section>
-<section class="section about" id="about">
-<div class="section-label">WHO WE ARE</div>
-<h2>ABOUT US</h2>
-<p>REVENGE STUDIOS is an independent creative studio building original worlds, unforgettable characters, and stories worth telling.</p>
+
+<section class="section characters">
+<div class="label">EXPLORE OUR UNIVERSE</div>
+<h2 class="section-title">MEET THE CHARACTERS</h2>
+<a href="characters.html" class="characters-card">
+<h2>CHARACTERS</h2>
+</a>
 </section>
-<footer>© 2026 REVENGE STUDIOS. ALL RIGHTS RESERVED.</footer>
+
+<footer>
+REVENGE STUDIOS — WE CREATE LEGENDS.<br>
+© 2026 REVENGE STUDIOS. ALL RIGHTS RESERVED.
+</footer>
+
 <script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./service-worker.js");
-    });
-  }
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
 </script>
+   
 </body>
- <section class="upcoming">
-  <div class="section-heading">
-    <span>THE FUTURE OF REVENGE STUDIOS</span>
-    <h2>UPCOMING <b>PROJECTS</b></h2>
-    <p>NEW WORLDS. NEW STORIES. NEW LEGENDS.</p>
-  </div>
-
-  <div class="projects-grid">
-
-    <div class="project-card reverb">
-      <div class="project-content">
-        <span class="project-number">PROJECT 01</span>
-        <h3>REVERB</h3>
-        <p>FIRST EDITION</p>
-        <a href="reverb-promo.html" class="read-button">READ NOW</a>
-      </div>
-    </div>
-
-    <div class="project-card mystery">
-      <div class="project-content">
-        <span class="project-number">PROJECT 02</span>
-        <h3>THE NEXT LEGEND</h3>
-        <p>ANOTHER STORY IS COMING</p>
-        <span class="status">IN DEVELOPMENT</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<style>
-.upcoming {
-  padding: 85px 20px;
-  background: linear-gradient(180deg,#080808,#171010,#080808);
-  color: white;
-  text-align: center;
-}
-.section-heading span {
-  color: #e50914;
-  font-size: 11px;
-  letter-spacing: 4px;
-}
-.section-heading h2 {
-  font-size: 36px;
-  letter-spacing: 3px;
-  margin: 15px 0;
-}
-.section-heading h2 b {
-  color: #e50914;
-}
-.section-heading p {
-  color: #999;
-  font-size: 11px;
-  letter-spacing: 3px;
-}
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
-  gap: 25px;
-  max-width: 950px;
-  margin: 50px auto 0;
-}
-.project-card {
-  min-height: 300px;
-  display: flex;
-  align-items: end;
-  text-align: left;
-  padding: 28px;
-  box-sizing: border-box;
-  border: 1px solid #383030;
-  position: relative;
-  overflow: hidden;
-  transition: .3s;
-}
-.project-card:hover {
-  transform: translateY(-8px);
-  border-color: #e50914;
-  box-shadow: 0 10px 35px #e5091433;
-}
-.reverb {
-  background: radial-gradient(ellipse at 50% 30%,#38151b,#12090c 65%,#050505);
-}
-.mystery {
-  background: radial-gradient(ellipse at 50% 30%,#292929,#101010 65%,#050505);
-}
-.project-content {
-  position: relative;
-}
-.project-number {
-  color: #e50914;
-  font-size: 11px;
-  letter-spacing: 3px;
-}
-.project-content h3 {
-  font-size: 30px;
-  letter-spacing: 3px;
-  margin: 12px 0 5px;
-}
-.project-content p {
-  color: #aaa;
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-.status {
-   .read-button {
-  display: inline-block;
-  margin-top: 18px;
-  padding: 10px 20px;
-  border: 1px solid #e50914;
-  color: white;
-  text-decoration: none;
-  font-size: 10px;
-  letter-spacing: 2px;
-  transition: 0.3s;
-}
-
-.read-button:hover {
-  background: #e50914;
-  box-shadow: 0 0 20px #e50914;
-}
-  display: inline-block;
-  margin-top: 18px;
-  border: 1px solid #e50914;
-  color: #ff3943;
-  padding: 8px 13px;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-</style>
- <html/>
+</html>
