@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>COMICS | REVENGE STUDIOS</title>
+<title>THE REVERB | REVENGE STUDIOS</title>
 
 <style>
 * {
@@ -13,158 +13,111 @@
 }
 
 body {
-  background: #050505;
+  background: #000;
   color: #fff;
   font-family: Arial, Helvetica, sans-serif;
   overflow-x: hidden;
 }
 
-/* NAVIGATION */
+/* MAIN LAYOUT */
 
-.navbar {
-  min-height: 90px;
-  padding: 20px 6%;
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  background: #000;
+}
+
+/* LEFT PANEL */
+
+.left-panel {
+  min-height: 100vh;
+  padding: 28px 6%;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-bottom: 1px solid #202020;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: #030303;
   position: relative;
-  z-index: 10;
-  background: #050505;
+  z-index: 2;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: auto;
 }
 
 .logo {
-  font-size: 20px;
-  font-weight: 900;
-  letter-spacing: 2px;
-  white-space: nowrap;
-}
-
-.logo span {
   color: #d71920;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 1px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 25px;
 }
 
 .nav-links a {
-  color: #aaa;
+  color: #ddd;
   text-decoration: none;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1.5px;
-  transition: 0.3s;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: color 0.25s ease;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-  color: #fff;
+  color: #d71920;
 }
 
-/* MAIN SECTION */
-
-.hero {
-  width: 100%;
-  max-width: 1500px;
-  min-height: calc(100svh - 90px);
-  margin: auto;
-  padding: 25px 5%;
-  position: relative;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  isolation: isolate;
-  background:
-    radial-gradient(ellipse at 85% 55%,
-      rgba(15, 55, 120, 0.20),
-      transparent 48%),
-    radial-gradient(ellipse at 15% 80%,
-      rgba(150, 10, 20, 0.10),
-      transparent 45%),
-    #050505;
-}
-
-/* TOBBY - RIGHT SIDE */
-
-.character {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 57%;
-  height: 100%;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  z-index: 1;
-  pointer-events: none;
-}
-
-.character img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: right bottom;
-  mix-blend-mode: screen;
-  filter: drop-shadow(-15px 0 35px rgba(15, 55, 130, 0.22));
-}
-
-/* LEFT SIDE */
+/* MAIN CONTENT */
 
 .content {
-  width: 53%;
-  position: relative;
-  z-index: 2;
+  margin-top: auto;
+  margin-bottom: auto;
+  padding: 65px 0 45px;
 }
 
 .eyebrow {
   color: #d71920;
-  font-size: 11px;
+  font-size: 10px;
+  letter-spacing: 3px;
   font-weight: bold;
-  letter-spacing: 4px;
-  margin-bottom: 22px;
+  margin-bottom: 25px;
 }
 
 .title {
-  display: block;
-  width: max-content;
-  max-width: 100%;
-  white-space: nowrap;
-  font-size: clamp(42px, 6.2vw, 88px);
-  line-height: 1;
+  font-size: clamp(55px, 7vw, 100px);
+  line-height: 0.88;
   font-weight: 1000;
   letter-spacing: -4px;
-  transform: scaleY(1.28);
+  margin-bottom: 42px;
+  transform: scaleY(1.12);
   transform-origin: left center;
-  margin: 0 0 48px;
-  text-shadow: 0 0 25px rgba(255,255,255,0.08);
 }
 
 .title span {
-  color: #d71920;
+  display: block;
+  color: #fff;
 }
 
 /* COMIC CARD */
 
 .comic-card {
-  width: 285px;
-  max-width: 85%;
-  padding: 11px;
-  background: rgba(13, 13, 13, 0.94);
-  border: 1px solid #333;
-  border-radius: 9px;
-  box-shadow: 0 15px 45px rgba(0,0,0,0.65);
-  transition: 0.3s ease;
-}
-
-.comic-card:hover {
-  border-color: #b71922;
-  box-shadow: 0 12px 40px rgba(180, 15, 25, 0.20);
-  transform: translateY(-4px);
+  width: 290px;
+  max-width: 100%;
+  padding: 10px;
+  background: #080808;
+  border: 1px solid #292929;
+  border-radius: 3px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
 }
 
 .comic-cover {
@@ -172,85 +125,138 @@ body {
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: contain;
-  background: #080808;
-  border-radius: 5px;
+  background: #050505;
 }
 
 .read-now {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 10px;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  min-height: 58px;
-  margin-top: 11px;
   background: #c71922;
-  color: white;
+  color: #fff;
   text-decoration: none;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 900;
   letter-spacing: 3px;
-  border-radius: 4px;
-  transition: 0.25s;
+  transition: background 0.25s ease;
 }
 
 .read-now:hover {
   background: #ed202a;
 }
 
-/* MOBILE */
+/* RIGHT PANEL */
 
-@media (max-width: 700px) {
+.right-panel {
+  min-height: 100vh;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,0.15),
+      transparent 35%
+    ),
+    #090909;
+}
 
-  .navbar {
-    min-height: 112px;
-    padding: 17px 10px;
-    flex-direction: column;
-    justify-content: center;
-    gap: 17px;
+.tobby-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+  .page {
+    grid-template-columns: 54% 46%;
   }
 
-  .logo {
-    font-size: 19px;
+  .left-panel {
+    padding: 24px 5%;
   }
 
   .nav-links {
-    width: 100%;
-    justify-content: center;
-    gap: clamp(13px, 4vw, 25px);
+    gap: 15px;
   }
 
   .nav-links a {
-    font-size: 10px;
-    letter-spacing: 0.7px;
-  }
-
-  .hero {
-    min-height: calc(100svh - 112px);
-    padding: 22px 5%;
-    align-items: center;
-  }
-
-  .content {
-    width: 56%;
-  }
-
-  .eyebrow {
-    font-size: 8px;
-    letter-spacing: 2px;
-    margin-bottom: 18px;
+    font-size: 9px;
   }
 
   .title {
-    font-size: clamp(29px, 7vw, 49px);
-    letter-spacing: -2px;
-    margin-bottom: 35px;
-    transform: scaleY(1.3);
+    font-size: clamp(45px, 7vw, 65px);
+    letter-spacing: -3px;
   }
 
   .comic-card {
     width: 100%;
-    max-width: 245px;
-    padding: 7px;
+    max-width: 290px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+  .page {
+    grid-template-columns: 54% 46%;
+    min-height: 100svh;
+  }
+
+  .left-panel {
+    min-height: 100svh;
+    padding: 22px 12px;
+  }
+
+  .header {
+    gap: 24px;
+  }
+
+  .logo {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-links {
+    gap: 9px;
+    flex-wrap: nowrap;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .content {
+    padding: 50px 0 25px;
+  }
+
+  .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.3px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    font-size: clamp(34px, 8vw, 43px);
+    letter-spacing: -2px;
+    line-height: 0.95;
+    margin-bottom: 30px;
+  }
+
+  .comic-card {
+    width: 100%;
+    padding: 6px;
   }
 
   .comic-cover {
@@ -258,56 +264,41 @@ body {
   }
 
   .read-now {
-    min-height: 48px;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-top: 8px;
+    min-height: 42px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-top: 7px;
   }
 
-  .character {
-    width: 59%;
-    height: 100%;
-    right: 0;
+  .right-panel {
+    min-height: 100svh;
   }
 
-  .character img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: right bottom;
+  .tobby-image {
+    min-height: 100svh;
+    object-fit: cover;
+    object-position: center top;
   }
 }
 
-/* SMALL PHONES */
+/* VERY SMALL PHONES */
 
-@media (max-width: 380px) {
+@media (max-width: 360px) {
+  .left-panel {
+    padding-left: 9px;
+    padding-right: 9px;
+  }
+
   .nav-links {
-    gap: 11px;
+    gap: 7px;
   }
 
   .nav-links a {
-    font-size: 9px;
-  }
-
-  .content {
-    width: 57%;
-  }
-
-  .title {
-    font-size: 28px;
-    letter-spacing: -1.5px;
-  }
-
-  .eyebrow {
     font-size: 7px;
   }
 
-  .comic-card {
-    padding: 6px;
-  }
-
-  .read-now {
-    min-height: 43px;
+  .title {
+    font-size: 32px;
   }
 }
 </style>
@@ -315,54 +306,69 @@ body {
 
 <body>
 
-<header class="navbar">
-  <div class="logo">
-    REVENGE <span>STUDIOS</span>
-  </div>
+<main class="page">
 
-  <nav class="nav-links">
-    <a href="index.html">HOME</a>
-    <a href="comics.html" class="active">COMICS</a>
-    <a href="about.html">ABOUT</a>
-    <a href="contact.html">CONTACT</a>
-  </nav>
-</header>
+  <!-- LEFT SIDE -->
 
-<main class="hero">
+  <section class="left-panel">
 
-  <section class="content">
+    <header class="header">
 
-    <p class="eyebrow">A REVENGE STUDIOS ORIGINAL</p>
+      <div class="logo">
+        REVENGE STUDIOS
+      </div>
 
-    <h1 class="title">
-      THE <span>REVERB</span>
-    </h1>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="comics.html" class="active">COMICS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
 
-    <div class="comic-card">
+    </header>
 
-      <img
-        class="comic-cover"
-        src="1796600439779.jpg"
-        alt="THE REVERB comic cover"
-      >
+    <section class="content">
 
-      <a href="#" class="read-now">
-        READ NOW
-      </a>
+      <p class="eyebrow">
+        A REVENGE STUDIOS ORIGINAL
+      </p>
 
-    </div>
+      <h1 class="title">
+        THE
+        <span>REVERB</span>
+      </h1>
+
+      <div class="comic-card">
+
+        <img
+          class="comic-cover"
+          src="1796600439779.jpg"
+          alt="THE REVERB comic cover"
+        >
+
+        <a href="#" class="read-now">
+          READ NOW
+        </a>
+
+      </div>
+
+    </section>
 
   </section>
 
-  <div class="character">
+  <!-- RIGHT SIDE -->
+
+  <section class="right-panel">
+
     <img
+      class="tobby-image"
       src="1796689206915.jpg"
       alt="Tobby Harrison in his REVERB suit"
     >
-  </div>
+
+  </section>
 
 </main>
 
 </body>
 </html>
-
